@@ -10,7 +10,7 @@
       <NuxtLink to="#contacto">CONTACTO</NuxtLink>
     </nav>
     <!-- BOTÓN RESERVA -->
-    <a id="nav-reserva" href="https://agenda.kumbio.com/wonder-nails-1212" class="book-now" target="_blank" aria-label="Haz tu reserva en línea">
+    <a id="nav-reserva" href="https://app.sari-plus.com/reservationOnline?owner=e6d5ccae-f69a-493e-bcb8-00a901a60592" class="book-now" target="_blank" aria-label="Haz tu reserva en línea">
       RESERVAR <i class="fa-regular fa-calendar"></i>
     </a>
   </header>

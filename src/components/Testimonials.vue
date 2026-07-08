@@ -29,7 +29,7 @@
 
     <div class="testimonial-cta">
       <a
-        href="https://agenda.kumbio.com/wonder-nails-1212"
+        href="https://app.sari-plus.com/reservationOnline?owner=e6d5ccae-f69a-493e-bcb8-00a901a60592"
         class="appointment-btn"
         target="_blank"
         aria-label="Haz tu reserva en línea"
