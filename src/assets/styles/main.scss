@@ -84,13 +84,16 @@ nav a:hover {
 }
 
 .hero {
-  background-image: url('/images/hero.jpg');
+  background-image: url('/images/hero.webp');
+  background-image:
+    url('/images/hero.webp'),
+    url('/images/hero.jpg');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   min-height: 100vh;
   height: 100vh;
-  max-height: 1200px; /* Evita alturas excesivas en pantallas muy grandes */
+  max-height: 1200px;
   display: flex;
   align-items: center;
   justify-content: center;
