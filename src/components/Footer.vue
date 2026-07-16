@@ -42,8 +42,18 @@
       </div>
       <div class="footer-section visit-us">
         <h4>VISÍTANOS</h4>
-        <p>Cra. 44a #18-16<br />Villavicencio, Meta</p>
-        <p>Lunes - Viernes: 9:00 AM - 6:00 PM<br />Sábado: 9:00AM - 5:00PM<br />Domingo: Cerrado</p>
+        <div class="locations-footer">
+          <div class="location-footer-item">
+            <h5>Buque</h5>
+            <p>Cra. 44a #18-16<br />Villavicencio, Meta</p>
+            <p class="hours">Lunes - Viernes: 9:00 AM - 6:00 PM<br />Sábado: 9:00 AM - 5:00 PM</p>
+          </div>
+          <div class="location-footer-item">
+            <h5>Caudal</h5>
+            <p>Cra. 30 #46-11<br />Villavicencio, Meta</p>
+            <p class="hours">Lunes - Sábado: 10:00 AM - 8:00 PM<br />Domingo: Cerrado</p>
+          </div>
+        </div>
       </div>
     </div>
     <div class="footer-bottom">
