@@ -842,3 +842,45 @@ nav a:hover {
     height: auto;
   }
 }
+
+.locations-footer {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+  align-items: flex-start;
+  margin-top: -1rem;
+}
+
+.visit-us h4 {
+  margin-bottom: 0rem;
+}
+
+.location-footer-item {
+  flex: 1;
+  min-width: 150px;
+}
+
+.location-footer-item h5 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: $primary;
+  font-weight: 600;
+}
+
+.location-footer-item p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.location-footer-item p.hours {
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+@media (max-width: 768px) {
+  .locations-footer {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
