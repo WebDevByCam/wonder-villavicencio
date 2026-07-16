@@ -26,7 +26,7 @@
         </p>
         <p>
           <i class="fas fa-envelope"></i>
-          <a href="mailto:wondernailsvillavicencio@gmail.com">wondervillavicencio@gmail.com</a>
+          <a href="mailto:wondernailsvillavicencio@gmail.com"> wondervillavicencio@gmail.com</a>
         </p>
         <div class="social-icons">
           <a href="https://www.instagram.com/wondervillavicencio/" target="_blank" aria-label="Instagram">
