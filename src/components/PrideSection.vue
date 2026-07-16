@@ -1,5 +1,20 @@
 <template>
   <section class="pride-service-section">
+    <!-- Sección Original de About -->
+    <div class="pride-service-container">
+      <div class="pride-text">
+        <h3>Estamos orgullosos de nuestro servicio</h3>
+        <p>
+          Descubre un Oasis de belleza con nosotros, donde cada detalle ha sido cuidadosamente diseñado y pensado en ti. Dedica tiempo a cuidarte y sumérgete en una experiencia única donde el foco principal eres tú.
+        </p>
+        <p>
+          Relájate y renueva tu belleza con nuestros servicios especializados, porque para nosotros tu bienestar es nuestra prioridad. Ven a visitarnos, somos <strong>Wonder Villavicencio.</strong>
+          <br />
+        </p>
+        <a href="#servicios" class="view-services-btn">Ver Servicios</a>
+      </div>
+    </div>
+
     <!-- Sección de Ubicaciones -->
     <div class="locations-section">
       <h3 class="locations-title">Nuestras Ubicaciones</h3>
@@ -53,8 +68,8 @@
               <i class="fas fa-phone"></i> <a href="tel:+573150777799">+57 315 077 7799</a>
             </p>
             <p class="location-hours">
-              <i class="fas fa-clock"></i> Lunes - Viernes: 9:00 AM - 6:00 PM<br>
-              <span style="margin-left: 28px;">Sábado: 9:00 AM - 5:00 PM</span>
+              <i class="fas fa-clock"></i> Lunes - Sábado: 10:00 AM - 8:00 PM<br>
+              <span style="margin-left: 28px;">Domingo: Cerrado</span>
             </p>
           </div>
           <div class="location-map">
@@ -71,21 +86,6 @@
           </div>
           <a href="https://agenda.kumbio.com/wonder-nails-1212" target="_blank" class="reserve-btn">Reservar Cita</a>
         </div>
-      </div>
-    </div>
-
-    <!-- Sección Original de About -->
-    <div class="pride-service-container">
-      <div class="pride-text">
-        <h3>Estamos orgullosos de nuestro servicio</h3>
-        <p>
-          Descubre un Oasis de belleza con nosotros, donde cada detalle ha sido cuidadosamente diseñado y pensado en ti. Dedica tiempo a cuidarte y sumérgete en una experiencia única donde el foco principal eres tú.
-        </p>
-        <p>
-          Relájate y renueva tu belleza con nuestros servicios especializados, porque para nosotros tu bienestar es nuestra prioridad. Ven a visitarnos, somos <strong>Wonder Villavicencio.</strong>
-          <br />
-        </p>
-        <a href="#servicios" class="view-services-btn">Ver Servicios</a>
       </div>
     </div>
   </section>
