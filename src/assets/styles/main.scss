@@ -557,7 +557,7 @@ nav a:hover {
 }
 
 .pride-service-section {
-  padding: 80px 40px;
+  padding: 40px 20px;
   border-top: 2px solid $primary;
   background-color: $white;
   border-bottom: 2px solid $primary;
@@ -882,5 +882,7 @@ nav a:hover {
   .locations-footer {
     flex-direction: column;
     gap: 1.5rem;
+    justify-content: center;
+    align-items: center;
   }
 }

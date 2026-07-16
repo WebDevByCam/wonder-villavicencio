@@ -231,12 +231,13 @@
 /* Responsive */
 @media (max-width: 768px) {
   .locations-section {
-    padding: 40px 20px;
+    padding: 0px 0px;
   }
 
   .locations-grid {
     grid-template-columns: 1fr;
     gap: 30px;
+    padding: 20px 0px;
   }
 
   .locations-title {
@@ -244,7 +245,7 @@
   }
 
   .location-card {
-    padding: 20px;
+    padding: 10px;
   }
 }
 
