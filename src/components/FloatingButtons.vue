@@ -9,6 +9,8 @@
       <i class="fab fa-whatsapp"></i>
     </a>
 
+    <!-- ENLACE ORIGINAL. TEMPORAL DICIEMBRE: para volver a la reserva online, descomentar
+         este enlace y borrar el botón "TEMPORAL DICIEMBRE" de abajo.
     <a
       href="https://app.sari-plus.com/reservationOnline?owner=e6d5ccae-f69a-493e-bcb8-00a901a60592"
       target="_blank"
@@ -17,11 +19,24 @@
     >
       <i class="fas fa-calendar-check"></i>
     </a>
+    -->
+    <!-- TEMPORAL DICIEMBRE: abre el aviso de reservas por WhatsApp -->
+    <a
+      href="#reserva-aviso"
+      class="floating-btn reserva-btn"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Reserva"
+      @click.prevent="abrirAvisoReserva"
+    >
+      <i class="fas fa-calendar-check"></i>
+    </a>
   </div>
 </template>
 
 <script setup lang="ts">
-// No se necesita lógica adicional
+// TEMPORAL DICIEMBRE: aviso de reservas por WhatsApp
+const { abrir: abrirAvisoReserva } = useReservaAviso()
 </script>
 
 <style scoped>

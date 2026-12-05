@@ -28,6 +28,8 @@
     </div>
 
     <div class="testimonial-cta">
+      <!-- ENLACE ORIGINAL. TEMPORAL DICIEMBRE: para volver a la reserva online, descomentar
+           este enlace y borrar el botón "TEMPORAL DICIEMBRE" de abajo.
       <a
         href="https://app.sari-plus.com/reservationOnline?owner=e6d5ccae-f69a-493e-bcb8-00a901a60592"
         class="appointment-btn"
@@ -36,11 +38,26 @@
       >
         HAZ TU RESERVA
       </a>
+      -->
+      <!-- TEMPORAL DICIEMBRE: abre el aviso de reservas por WhatsApp -->
+      <a
+        href="#reserva-aviso"
+        class="appointment-btn"
+        role="button"
+        aria-haspopup="dialog"
+        aria-label="Haz tu reserva"
+        @click.prevent="abrirAvisoReserva"
+      >
+        HAZ TU RESERVA
+      </a>
     </div>
   </section>
 </template>
 
 <script setup lang="ts">
+// TEMPORAL DICIEMBRE: aviso de reservas por WhatsApp
+const { abrir: abrirAvisoReserva } = useReservaAviso()
+
 const testimonials = [
   {
     id: 1,

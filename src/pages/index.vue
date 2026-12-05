@@ -10,6 +10,8 @@
     </main>
     <Footer />
     <FloatingButtons />
+    <!-- TEMPORAL DICIEMBRE: pop-up "reservas por WhatsApp" que abren los botones de reserva -->
+    <ReservaAviso />
   </div>
 </template>
 
