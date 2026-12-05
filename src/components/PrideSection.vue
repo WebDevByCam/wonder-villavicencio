@@ -51,7 +51,12 @@
               title="Ubicación Buque"
             ></iframe>
           </div>
+          <!-- ENLACE ORIGINAL. TEMPORAL DICIEMBRE: para volver a la reserva online, descomentar
+               este enlace y borrar el botón "TEMPORAL DICIEMBRE" de abajo.
           <a href="https://agenda.kumbio.com/wonder-nails-1212" target="_blank" class="reserve-btn">Reservar Cita</a>
+          -->
+          <!-- TEMPORAL DICIEMBRE: abre el aviso de reservas por WhatsApp -->
+          <a href="#reserva-aviso" class="reserve-btn" role="button" aria-haspopup="dialog" @click.prevent="abrirAvisoReserva">Reservar Cita</a>
         </div>
 
         <!-- Ubicación Caudal -->
@@ -84,7 +89,12 @@
               title="Ubicación Caudal"
             ></iframe>
           </div>
+          <!-- ENLACE ORIGINAL. TEMPORAL DICIEMBRE: para volver a la reserva online, descomentar
+               este enlace y borrar el botón "TEMPORAL DICIEMBRE" de abajo.
           <a href="https://agenda.kumbio.com/wonder-nails-1212" target="_blank" class="reserve-btn">Reservar Cita</a>
+          -->
+          <!-- TEMPORAL DICIEMBRE: abre el aviso de reservas por WhatsApp -->
+          <a href="#reserva-aviso" class="reserve-btn" role="button" aria-haspopup="dialog" @click.prevent="abrirAvisoReserva">Reservar Cita</a>
         </div>
       </div>
     </div>
@@ -92,7 +102,8 @@
 </template>
 
 <script setup lang="ts">
-// No se necesita lógica adicional
+// TEMPORAL DICIEMBRE: aviso de reservas por WhatsApp
+const { abrir: abrirAvisoReserva } = useReservaAviso()
 </script>
 
 <style scoped>
