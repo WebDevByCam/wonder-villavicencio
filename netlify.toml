@@ -17,6 +17,18 @@
   status = 200
   conditions = { Host = ["link.wondervillavicencio.com"] }
 
+# Propuesta de rediseño: solo accesible por enlace directo, fuera de buscadores
+[[headers]]
+  for = "/propuesta/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/propuesta/assets/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "public, max-age=2592000"
+
 # default redirect for the Nuxt app (main site)
 [[redirects]]
   from = "/*"
