@@ -1,7 +1,9 @@
 [build]
   publish = "dist"
-  # generate the Nuxt site then include the static 'link' folder in the output
-  command = "npm run generate && cp -r src/link dist/link"
+  # El sitio principal es estático (public/index.html + public/assets). Se copia tal cual
+  # y se añade la carpeta 'link' para link.wondervillavicencio.com.
+  # El proyecto Nuxt de src/ ya no forma parte del build.
+  command = "rm -rf dist && mkdir -p dist && cp -r public/. dist/ && cp -r src/link dist/link"
 
 # root path on link host should go to the static index
 [[redirects]]
@@ -17,19 +19,26 @@
   status = 200
   conditions = { Host = ["link.wondervillavicencio.com"] }
 
-# Propuesta de rediseño: solo accesible por enlace directo, fuera de buscadores
+# Imágenes y fuentes del sitio principal: caché de 7 días (nombres sin hash).
+# CSS y JS no se listan: usan la caché por defecto de Netlify (se revalidan en cada
+# visita con ETag), así un cambio en site.css o site.js se ve de inmediato.
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# /propuesta queda reservada para futuras propuestas: fuera de buscadores
 [[headers]]
   for = "/propuesta/*"
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
-[[headers]]
-  for = "/propuesta/assets/*"
-  [headers.values]
-    X-Robots-Tag = "noindex, nofollow"
-    Cache-Control = "public, max-age=2592000"
-
-# default redirect for the Nuxt app (main site)
+# Cualquier otra ruta del sitio principal muestra la página de inicio
 [[redirects]]
   from = "/*"
   to = "/index.html"

@@ -1,75 +1,32 @@
-# Nuxt Minimal Starter
+# Wonder Villavicencio
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Sitio de [wondervillavicencio.com](https://wondervillavicencio.com) y de [link.wondervillavicencio.com](https://link.wondervillavicencio.com), desplegados en Netlify desde `main`.
 
-## Setup
+## Estructura
 
-Make sure to install dependencies:
+| Ruta | Qué es |
+|---|---|
+| `public/index.html` | Página principal. HTML, CSS y JS en un solo archivo, sin framework. |
+| `public/assets/` | Imágenes (AVIF y WebP), fuentes y Lenis (scroll suave) de la página principal. |
+| `public/images/` | Favicons, manifest y logo. |
+| `public/propuesta/` | Vacía a propósito. Reservada para futuras propuestas: no aparece en buscadores (`robots.txt` y cabecera `X-Robots-Tag`). |
+| `src/link/` | Página de enlaces de `link.wondervillavicencio.com`. |
+| `src/` (resto) | Proyecto Nuxt del sitio anterior. Ya no forma parte del build; queda solo como referencia. |
 
-```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
+## Ver en local
 
 ```bash
-# npm
-npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
+python -m http.server 1000 --directory public
 ```
 
-## Production
+Luego abrir http://localhost:1000.
 
-Build the application for production:
+## Despliegue
 
-```bash
-# npm
-npm run build
+Netlify ejecuta el comando de `netlify.toml`, que copia `public/` y `src/link/` a `dist/`. No hay paso de compilación.
 
-# pnpm
-pnpm build
+## Ajustes rápidos en `public/index.html`
 
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+- **Reservas:** al inicio del script, `RESERVA.modo` vale `'whatsapp'` (reservas por WhatsApp con el aviso de diciembre) u `'online'` (todos los botones abren sari-plus).
+- **Horarios:** el objeto `HOURS` del script calcula el estado "Abierta / Cerrada"; el texto visible está en la sección `#sedes`.
+- **Reseñas:** son tarjetas `<article class="rc">` dentro de `#rvTrack`. La calificación (4,8 · 123 opiniones) aparece en el hero y en `#opiniones`.
